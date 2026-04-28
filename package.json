@@ -1,0 +1,13 @@
+{
+  "name": "amazon-playwright-tests",
+  "version": "1.0.0",
+  "description": "Amazon automation tests using Playwright + JavaScript",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
